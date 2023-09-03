@@ -12,3 +12,5 @@ This is the screen of the calculator that will show thw result
 3- repeat the prosses until you finish
 
 4- At the end press at the equal sign " = " to show the result
+
+[daiialhahmii26@gmail.com](mailto:daiialhashmii26@gmail.com)
